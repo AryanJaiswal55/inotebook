@@ -27,15 +27,15 @@ props.showAlert("note is added successfully","success");
     <form className="conatainer">
 <div className="col-auto">
   <label  htmlFor="title" >Title</label>
-  <input type="text"  className="form-control-plaintext" id='title' 
-  name='title'  placeholder="email@example.com" onChange={onChange} value={note.title}/>
+  <input type="text" className="form-control-plaintext" id='title'
+  name='title' placeholder="Enter title" onChange={onChange} value={note.title}/>
 </div>
 <div className="col-auto">
   <label htmlFor="description" className="visually-hidden">description</label>
-  <input type="text" className="form-control"  onChange={onChange} id="desc" name='description' placeholder="Password" value={note.description}/>
+  <input type="text" className="form-control" onChange={onChange} id="desc" name='description' placeholder="Enter description" value={note.description}/>
   <label htmlFor="tag" className="visually-hidden">Tag</label>
-  <input type="text" className="form-control"  onChange={onChange} id="tag" name='tag' placeholder="Password" value={note.tag}/>
-</div>
+  <input type="text" className="form-control" onChange={onChange} id="tag" name='tag' placeholder="Enter tag (e.g. personal, work)" value={note.tag}/>
+  </div>
 <div className="col-auto my-3">
   <button type="submit" className="btn btn-primary mb-3" onClick={handleClick} disabled = {note.title.length<5 || note.description.length<5 || note.tag.length<5}>Add Note</button>
 </div>

@@ -48,7 +48,7 @@ function App() {
         </div>
     </Router>
     
-    <h1>this is my app</h1>
+    
     
     </NoteState>
    
